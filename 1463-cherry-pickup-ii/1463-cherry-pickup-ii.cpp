@@ -3,13 +3,13 @@ public:
     int cherryPickup(vector<vector<int>>& grid) {
         int n=grid[0].size();
         int m=grid.size();
-        int dp[m][n][n];
+        vector<vector<int>>next(n,vector<int>(n,0)),curr(n,vector<int>(n,0));
         for(int j1=0;j1<n;j1++){
             for(int j2=0;j2<n;j2++){
                 if(j1==j2)
-                dp[m-1][j1][j2]=grid[m-1][j1];
+                next[j1][j2]=grid[m-1][j1];
                 else
-                dp[m-1][j1][j2]=grid[m-1][j1]+grid[m-1][j2];
+                next[j1][j2]=grid[m-1][j1]+grid[m-1][j2];
             }
         }
         for(int i=m-2;i>=0;i--){
@@ -24,14 +24,15 @@ public:
                             else
                             value=grid[i][j1]+grid[i][j2];
                             if(j1+dj1>=0&&j1+dj1<n&&j2+dj2<n&&j2+dj2>=0)
-                            value+=dp[i+1][j1+dj1][j2+dj2];
+                            value+=next[j1+dj1][j2+dj2];
                             maxi=max(maxi,value);
                         }
                     }
-                    dp[i][j1][j2]=maxi;
+                    curr[j1][j2]=maxi;
                 }
             }
+            next=curr;
         }
-        return dp[0][0][n-1];
+        return next[0][n-1];
     }
 };
