@@ -8,12 +8,14 @@ all dsa problems solved till date
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 | [1463-cherry-pickup-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1463-cherry-pickup-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 | [1463-cherry-pickup-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1463-cherry-pickup-ii) |
 ## Matrix
 |  |
@@ -24,11 +26,13 @@ all dsa problems solved till date
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 ## Backtracking
 |  |
 | ------- |
