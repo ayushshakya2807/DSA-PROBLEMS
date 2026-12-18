@@ -6,6 +6,7 @@ all dsa problems solved till date
 ## Array
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
@@ -13,6 +14,7 @@ all dsa problems solved till date
 ## Dynamic Programming
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
@@ -24,6 +26,7 @@ all dsa problems solved till date
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
@@ -37,4 +40,12 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0494-target-sum) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
