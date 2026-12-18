@@ -1,27 +1,26 @@
 class Solution {
 public:
-    //top down memoize dp
-    int f(int ind,int sum,vector<int>&nums,vector<vector<int>>&dp,int offset){
-        if(sum+offset<0 || sum+offset>2*offset)
-            return 0;
-        if(ind==0) {
-            if(sum==nums[0]&&sum==-nums[0])
-            return 2;
-            if(sum==nums[0]||sum==-nums[0])
-            return 1;
-            return 0;
-        }
-        if(dp[ind][sum+offset]!=-1) return dp[ind][sum+offset];
-        int pos=f(ind-1,sum+nums[ind],nums,dp,offset);
-        int neg=f(ind-1,sum-nums[ind],nums,dp,offset);
-        return dp[ind][sum+offset]=pos+neg;
-    }
-    int findTargetSumWays(vector<int>& nums, int target) {
+    //tabulation approach
+    int findTargetSumWays(vector<int>& nums,int target) {
         int n=nums.size();
         int total=accumulate(nums.begin(),nums.end(),0);
         if(abs(target)>total)
-        return 0;
-     vector<vector<int>>dp(n,vector<int>(2*total+1,-1));
-     return f(n-1,target,nums,dp,total);   
+            return 0;
+        int offset=total;
+        vector<vector<int>>dp(n,vector<int>(2*total+1,0));
+        dp[0][nums[0]+offset]++;
+        dp[0][-nums[0]+offset]++;
+        // offset ko negative index ko handle krne ke liye use kar rhe hain
+        for(int i=1;i<n;i++){
+            for(int sum=-total;sum<=total;sum++){
+                int pos=0,neg=0;
+                if(sum-nums[i]>=-total)
+                    pos=dp[i-1][sum-nums[i]+offset];
+                if(sum+nums[i]<=total)
+                    neg=dp[i-1][sum+nums[i]+offset];
+                dp[i][sum+offset]=pos+neg;
+            }
+        }
+        return dp[n-1][target+offset];
     }
 };
