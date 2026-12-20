@@ -13,6 +13,7 @@ all dsa problems solved till date
 | [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 | [1463-cherry-pickup-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1463-cherry-pickup-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2104-sum-of-subarray-ranges) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -61,4 +62,12 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
