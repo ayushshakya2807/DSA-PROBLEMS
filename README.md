@@ -49,6 +49,7 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0322-coin-change) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -70,4 +71,24 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2104-sum-of-subarray-ranges) |
+## Hash Table
+|  |
+| ------- |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+## Tree
+|  |
+| ------- |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+## Sorting
+|  |
+| ------- |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 <!---LeetCode Topics End-->
