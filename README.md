@@ -14,6 +14,7 @@ all dsa problems solved till date
 | [1463-cherry-pickup-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1463-cherry-pickup-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2104-sum-of-subarray-ranges) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -23,6 +24,7 @@ all dsa problems solved till date
 | [0518-coin-change-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 | [1463-cherry-pickup-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1463-cherry-pickup-ii) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## Matrix
 |  |
 | ------- |
@@ -35,12 +37,14 @@ all dsa problems solved till date
 | [0494-target-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## Backtracking
 |  |
 | ------- |
