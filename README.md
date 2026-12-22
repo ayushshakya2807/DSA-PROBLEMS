@@ -67,6 +67,7 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
 | ------- |
@@ -79,6 +80,7 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Tree
 |  |
 | ------- |
@@ -91,8 +93,17 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Tree
 |  |
 | ------- |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
