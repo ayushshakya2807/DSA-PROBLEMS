@@ -23,6 +23,7 @@ all dsa problems solved till date
 | [0494-target-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
+| [1143-longest-common-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1143-longest-common-subsequence) |
 | [1463-cherry-pickup-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1463-cherry-pickup-ii) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## Matrix
@@ -66,6 +67,7 @@ all dsa problems solved till date
 ## String
 |  |
 | ------- |
+| [1143-longest-common-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1143-longest-common-subsequence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
@@ -106,4 +108,8 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
