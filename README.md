@@ -18,6 +18,7 @@ all dsa problems solved till date
 ## Dynamic Programming
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0115-distinct-subsequences) |
 | [0322-coin-change](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0322-coin-change) |
@@ -74,6 +75,7 @@ all dsa problems solved till date
 ## String
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0115-distinct-subsequences) |
 | [0516-longest-palindromic-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0516-longest-palindromic-subsequence) |
@@ -118,6 +120,7 @@ all dsa problems solved till date
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0044-wildcard-matching) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
@@ -137,4 +140,8 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0319-bulb-switcher) |
+## Recursion
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0044-wildcard-matching) |
 <!---LeetCode Topics End-->
