@@ -13,6 +13,7 @@ all dsa problems solved till date
 | [0518-coin-change-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 | [1463-cherry-pickup-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1463-cherry-pickup-ii) |
+| [1480-running-sum-of-1d-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1480-running-sum-of-1d-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2104-sum-of-subarray-ranges) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
@@ -146,4 +147,8 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0044-wildcard-matching) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
