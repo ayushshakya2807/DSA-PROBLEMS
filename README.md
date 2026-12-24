@@ -6,6 +6,7 @@ all dsa problems solved till date
 ## Array
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0322-coin-change](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0494-target-sum) |
@@ -21,6 +22,7 @@ all dsa problems solved till date
 | [0044-wildcard-matching](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0115-distinct-subsequences) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0322-coin-change](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0494-target-sum) |
