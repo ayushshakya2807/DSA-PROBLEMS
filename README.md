@@ -25,6 +25,7 @@ all dsa problems solved till date
 | [0518-coin-change-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0518-coin-change-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0583-delete-operation-for-two-strings) |
 | [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
+| [1092-shortest-common-supersequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1463-cherry-pickup-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1463-cherry-pickup-ii) |
@@ -73,6 +74,7 @@ all dsa problems solved till date
 | ------- |
 | [0516-longest-palindromic-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0583-delete-operation-for-two-strings) |
+| [1092-shortest-common-supersequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -121,6 +123,7 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0583-delete-operation-for-two-strings) |
+| [1092-shortest-common-supersequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1143-longest-common-subsequence) |
 ## Math
 |  |
