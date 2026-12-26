@@ -1,22 +1,31 @@
 class Solution {
 public:
-    //top down memoized dp
-    int f(int ind,int buy,int cap,vector<vector<vector<int>>>&dp,vector<int>&prices){
-        int n=prices.size();
-        if(ind==n||cap==0)
-        return 0;
-        long profit=0;
-        if(dp[ind][buy][cap]!=-1)
-        return dp[ind][buy][cap];
-        if(buy)
-        profit=max(-prices[ind]+f(ind+1,0,cap,dp,prices),f(ind+1,1,cap,dp,prices));
-        else
-        profit=max(prices[ind]+f(ind+1,1,cap-1,dp,prices),f(ind+1,0,cap,dp,prices));
-        return dp[ind][buy][cap]=profit;
-    }
+    //bottom up tabulation
     int maxProfit(vector<int>& prices) {
         int n=prices.size();
-        vector<vector<vector<int>>> dp(n,vector<vector<int>>(2,vector<int>(3,-1)));
-        return (int)f(0,1,2,dp,prices);
+        vector<vector<vector<int>>> dp(n+1,vector<vector<int>>(2,vector<int>(3,0)));
+        for(int ind=0;ind<n;ind++){
+            for(int buy=0;buy<=1;buy++){
+                dp[ind][buy][0]=0;
+            }
+        }
+        for(int buy=0;buy<=1;buy++){
+            for(int cap=0;cap<=2;cap++){
+                dp[0][buy][cap]=0;
+            }
+        }
+        for(int ind=n-1;ind>=0;ind--){
+            for(int buy=1;buy>=0;buy--){
+                for(int cap=1;cap<=2;cap++){
+                    long profit=0;
+                     if(buy)
+                     profit=max(-prices[ind]+dp[ind+1][0][cap],dp[ind+1][1][cap]);
+                     else
+                    profit=max(prices[ind]+dp[ind+1][1][cap-1],dp[ind+1][0][cap]);
+                     dp[ind][buy][cap]=profit;
+                }
+            }
+        }
+        return dp[0][1][2];
     }
 };
