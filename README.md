@@ -18,6 +18,7 @@ all dsa problems solved till date
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2104-sum-of-subarray-ranges) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
+| [3842-toggle-light-bulbs](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -105,6 +106,7 @@ all dsa problems solved till date
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2262-total-appeal-of-a-string](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3842-toggle-light-bulbs) |
 ## Tree
 |  |
 | ------- |
@@ -118,6 +120,7 @@ all dsa problems solved till date
 | ------- |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3842-toggle-light-bulbs) |
 ## Binary Tree
 |  |
 | ------- |
@@ -154,4 +157,8 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1480-running-sum-of-1d-array) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
