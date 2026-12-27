@@ -1,22 +1,23 @@
 class Solution {
 public:
-    // space optm. bottom up appraoch from buy and sell stocks 3
+    // alternative approach from dp37
+    int f(int ind,int trans,vector<vector<int>>&dp,vector<int>&prices,int k){
+        int n=prices.size();
+        if(ind==n||trans==2*k)
+        return 0;
+        if(dp[ind][trans]!=-1)
+        return dp[ind][trans];
+        long profit=0;
+        if(trans%2==0)
+        profit=max(-prices[ind]+f(ind+1,trans+1,dp,prices,k),f(ind+1,trans,dp,prices,k));
+        else
+        profit=max(prices[ind]+f(ind+1,trans+1,dp,prices,k),f(ind+1,trans,dp,prices,k));
+        return dp[ind][trans]=profit;
+
+    }
     int maxProfit(int k, vector<int>& prices) {
         int n=prices.size();
-        vector<vector<int>>next(2,vector<int>(k+1,0)),curr(2,vector<int>(k+1,0));
-        for(int ind=n-1;ind>=0;ind--){
-            for(int buy=1;buy>=0;buy--){
-                for(int cap=1;cap<=k;cap++){
-                    long profit=0;
-                     if(buy)
-                     profit=max(-prices[ind]+next[0][cap],next[1][cap]);
-                     else
-                    profit=max(prices[ind]+next[1][cap-1],next[0][cap]);
-                     curr[buy][cap]=profit;
-                }
-            }
-            next=curr;
-        }
-        return next[1][k];
+        vector<vector<int>>dp(n,vector<int>(2*k,-1));
+        return f(0,0,dp,prices,k);
     }
 };
