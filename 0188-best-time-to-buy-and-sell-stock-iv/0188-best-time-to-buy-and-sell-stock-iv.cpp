@@ -1,23 +1,19 @@
 class Solution {
 public:
-    // alternative approach from dp37
-    int f(int ind,int trans,vector<vector<int>>&dp,vector<int>&prices,int k){
-        int n=prices.size();
-        if(ind==n||trans==2*k)
-        return 0;
-        if(dp[ind][trans]!=-1)
-        return dp[ind][trans];
-        long profit=0;
-        if(trans%2==0)
-        profit=max(-prices[ind]+f(ind+1,trans+1,dp,prices,k),f(ind+1,trans,dp,prices,k));
-        else
-        profit=max(prices[ind]+f(ind+1,trans+1,dp,prices,k),f(ind+1,trans,dp,prices,k));
-        return dp[ind][trans]=profit;
-
-    }
+    // alternative approach from dp37 bottom up tabulation
     int maxProfit(int k, vector<int>& prices) {
         int n=prices.size();
-        vector<vector<int>>dp(n,vector<int>(2*k,-1));
-        return f(0,0,dp,prices,k);
+        vector<vector<int>>dp(n+1,vector<int>(2*k+1,-0));
+       for(int ind=n-1;ind>=0;ind--){
+        for(int trans=2*k-1;trans>=0;trans--){
+            long profit=0;
+            if(trans%2==0)
+            profit=max(-prices[ind]+dp[ind+1][trans+1],dp[ind+1][trans]);
+            else
+            profit=max(prices[ind]+dp[ind+1][trans+1],dp[ind+1][trans]);
+            dp[ind][trans]=profit;
+        }
+       }
+       return dp[0][0];
     }
 };
