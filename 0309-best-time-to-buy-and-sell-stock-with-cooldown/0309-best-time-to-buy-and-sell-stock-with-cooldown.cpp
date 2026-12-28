@@ -1,18 +1,21 @@
 class Solution {
 public:
+    // tabulation and space optm.
     int maxProfit(vector<int>& prices) {
         int n=prices.size();
-        vector<vector<int>>dp(n+2,vector<int>(2,0));
+        vector<int>next(2,0),curr(2,0),next_next(2,0);
         for(int ind=n-1;ind>=0;ind--){
             for(int buy=1;buy>=0;buy--){
                 long profit=0;
                 if(buy)
-                profit=max(-prices[ind]+dp[ind+1][0],dp[ind+1][1]);
+                profit=max(-prices[ind]+next[0],next[1]);
                 else
-                profit=max(prices[ind]+dp[ind+2][1],dp[ind+1][0]);
-                dp[ind][buy]=profit; 
+                profit=max(prices[ind]+next_next[1],next[0]);
+                curr[buy]=profit; 
             }
+            next_next=next;
+            next=curr;
         }
-        return dp[0][1];
+        return curr[1];
     }
 };
