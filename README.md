@@ -18,6 +18,7 @@ all dsa problems solved till date
 | [0494-target-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0518-coin-change-ii) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [1048-longest-string-chain](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 | [1463-cherry-pickup-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1463-cherry-pickup-ii) |
 | [1480-running-sum-of-1d-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1480-running-sum-of-1d-array) |
@@ -45,6 +46,7 @@ all dsa problems solved till date
 | [0518-coin-change-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0518-coin-change-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0583-delete-operation-for-two-strings) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [1048-longest-string-chain](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 | [1092-shortest-common-supersequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1143-longest-common-subsequence) |
@@ -89,6 +91,7 @@ all dsa problems solved till date
 ## Two Pointers
 |  |
 | ------- |
+| [1048-longest-string-chain](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1048-longest-string-chain) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
 |  |
@@ -98,6 +101,7 @@ all dsa problems solved till date
 | [0115-distinct-subsequences](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0115-distinct-subsequences) |
 | [0516-longest-palindromic-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0583-delete-operation-for-two-strings) |
+| [1048-longest-string-chain](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
@@ -117,6 +121,7 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1048-longest-string-chain](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1048-longest-string-chain) |
 | [2262-total-appeal-of-a-string](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3842-toggle-light-bulbs) |
@@ -133,6 +138,7 @@ all dsa problems solved till date
 | ------- |
 | [0368-largest-divisible-subset](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0368-largest-divisible-subset) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1048-longest-string-chain](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1048-longest-string-chain) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3842-toggle-light-bulbs) |
 ## Binary Tree
