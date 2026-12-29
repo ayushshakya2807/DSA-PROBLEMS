@@ -1,18 +1,18 @@
 class Solution {
 public:
-    // tabulation and space optm.
+    // tabulation and space optm. O(n)
+    // this code is useful for printing LIS
     int lengthOfLIS(vector<int>& nums) {
         int n=nums.size();
-        vector<int>next(n+1,0),curr(n+1,0);
-        for(int ind=n-1;ind>=0;ind--){
-            for(int prev=ind-1;prev>=-1;prev--){
-                int len=next[prev+1];
-                if(prev==-1||nums[ind]>nums[prev])
-                len=max(len,1+next[ind+1]);
-                curr[prev+1]=len;
+        vector<int>dp(n,1);
+        int maxi=1;
+        for(int ind=0;ind<n;ind++){
+            for(int prev=0;prev<=ind-1;prev++){
+              if(nums[prev]<nums[ind])
+              dp[ind]=max(dp[ind],1+dp[prev]);
             }
-            next=curr;
+            maxi=max(maxi,dp[ind]);
         }
-        return next[0];
+        return maxi;
     }
 };
