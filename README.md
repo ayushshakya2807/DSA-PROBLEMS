@@ -27,6 +27,7 @@ all dsa problems solved till date
 | [2104-sum-of-subarray-ranges](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2104-sum-of-subarray-ranges) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3842-toggle-light-bulbs](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3842-toggle-light-bulbs) |
+| [3909-compare-sums-of-bitonic-parts](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3909-compare-sums-of-bitonic-parts) |
 ## Dynamic Programming
 |  |
 | ------- |
