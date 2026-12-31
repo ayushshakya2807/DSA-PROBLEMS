@@ -214,4 +214,8 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
