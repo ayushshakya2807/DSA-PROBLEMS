@@ -111,6 +111,7 @@ all dsa problems solved till date
 | [0583-delete-operation-for-two-strings](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0583-delete-operation-for-two-strings) |
 | [1048-longest-string-chain](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1092-shortest-common-supersequence) |
+| [1106-parsing-a-boolean-expression](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1106-parsing-a-boolean-expression) |
 | [1143-longest-common-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -121,6 +122,7 @@ all dsa problems solved till date
 ## Stack
 |  |
 | ------- |
+| [1106-parsing-a-boolean-expression](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1106-parsing-a-boolean-expression) |
 | [2104-sum-of-subarray-ranges](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
@@ -188,6 +190,7 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0044-wildcard-matching) |
+| [1106-parsing-a-boolean-expression](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1106-parsing-a-boolean-expression) |
 ## Prefix Sum
 |  |
 | ------- |
