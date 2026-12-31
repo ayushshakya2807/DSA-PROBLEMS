@@ -20,6 +20,7 @@ all dsa problems solved till date
 | [0518-coin-change-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0518-coin-change-ii) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [1043-partition-array-for-maximum-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 | [1463-cherry-pickup-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1463-cherry-pickup-ii) |
@@ -54,6 +55,7 @@ all dsa problems solved till date
 | [0583-delete-operation-for-two-strings](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0583-delete-operation-for-two-strings) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [1043-partition-array-for-maximum-sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 | [1092-shortest-common-supersequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1092-shortest-common-supersequence) |
