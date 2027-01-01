@@ -6,6 +6,7 @@ all dsa problems solved till date
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0031-next-permutation) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
@@ -105,6 +106,7 @@ all dsa problems solved till date
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0031-next-permutation) |
 | [1048-longest-string-chain](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1048-longest-string-chain) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
