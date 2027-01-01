@@ -6,6 +6,7 @@ all dsa problems solved till date
 ## Array
 |  |
 | ------- |
+| [0018-4sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0031-next-permutation) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -106,6 +107,7 @@ all dsa problems solved till date
 ## Two Pointers
 |  |
 | ------- |
+| [0018-4sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0031-next-permutation) |
 | [1048-longest-string-chain](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1048-longest-string-chain) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -157,6 +159,7 @@ all dsa problems solved till date
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0018-4sum) |
 | [0368-largest-divisible-subset](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0368-largest-divisible-subset) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1048-longest-string-chain](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1048-longest-string-chain) |
