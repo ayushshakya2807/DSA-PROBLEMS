@@ -210,6 +210,7 @@ all dsa problems solved till date
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0300-longest-increasing-subsequence) |
 ## Longest Increasing Subsequence
 |  |
@@ -228,4 +229,8 @@ all dsa problems solved till date
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
