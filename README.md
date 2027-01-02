@@ -127,6 +127,7 @@ all dsa problems solved till date
 | [1106-parsing-a-boolean-expression](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1106-parsing-a-boolean-expression) |
 | [1143-longest-common-subsequence](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2262-total-appeal-of-a-string) |
@@ -146,6 +147,7 @@ all dsa problems solved till date
 | ------- |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1048-longest-string-chain](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1048-longest-string-chain) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushshakya2807/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
